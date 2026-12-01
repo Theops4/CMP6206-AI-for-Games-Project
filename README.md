@@ -20,16 +20,15 @@ Level design (Design inspired from league of legends: 3 main paths to force inte
 Methodology - Kanban(below) : Simple plan of action is to work on the AI functionalities first getting my 3 models working then work on the other aspects such as level design and pathfinding algorithms 
 
 TODO (sort of in order):
-1. Construct a pathfinding solution
-2. Workout sensors
-3. Make Pheremone system
-4. Implement more advanced behaviours for all 3 AIs 
-5. Integrate everything into one game scene
-6. Debug and Test
+1. Workout sensors
+2. Make Pheremone system
+3. Implement more advanced behaviours for all 3 AIs 
+4. Integrate everything into one game scene
+5. Debug and Test
 
 In Progress:
 1. Implement basic GOAP - still need to add in base behaviour
-2. Construct a pathfinding solution - need to start pathfinding
+
 
 DONE:
 1. Implement basic FSM
@@ -45,6 +44,10 @@ DONE:
    <img width="200" height="120" alt="ant" src="https://github.com/user-attachments/assets/4ad1d5c6-edc9-4790-ad7d-4cd38a96565a" />
 4. Plan out and build the game map
 <img width="450" height="250" alt="Screenshot 2026-11-25 193035" src="https://github.com/user-attachments/assets/79a76b08-ca9a-4b14-81a2-315d46642abf" />
+
+5. Constructed A* algorithm with navmesh#
+   <img width="450" height="250" alt="image" src="https://github.com/user-attachments/assets/6060811d-ea5f-46c0-979b-f2171a358b19" />
+
 
 
 Code profiling: Monitor RAM usage especially when implementing the pheromone system
