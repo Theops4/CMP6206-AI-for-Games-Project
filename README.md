@@ -45,8 +45,8 @@ DONE:
 4. Plan out and build the game map
 <img width="450" height="250" alt="Screenshot 2026-11-25 193035" src="https://github.com/user-attachments/assets/79a76b08-ca9a-4b14-81a2-315d46642abf" />
 
-5. Constructed A* algorithm with navmesh#
-   <img width="450" height="250" alt="image" src="https://github.com/user-attachments/assets/6060811d-ea5f-46c0-979b-f2171a358b19" />
+5. Constructed A* algorithm with navmesh
+<img width="450" height="250" alt="image" src="https://github.com/user-attachments/assets/6060811d-ea5f-46c0-979b-f2171a358b19" />
 
 
 
