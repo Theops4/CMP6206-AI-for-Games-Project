@@ -2,36 +2,36 @@ using UnityEngine;
 
 public class Agent : MonoBehaviour
 {
-    StateManager sm = new StateManager();
-    void Start()
-    {
-        sm.ChangeState(new WalkState(this));
-        
-}
+    public Grid_Astar grid;
+    public Transform home;
 
-    void Update()
+    private StateManager sm = new StateManager();
+
+    private void Start()
+    {
+        ChangeState(new WalkState(this));
+    }
+
+    private void Update()
     {
         sm.Update();
-        
     }
 
-    void OnCollisionEnter(Collision collision)
+    public void ChangeState(State newState)
     {
-        Debug.Log($"Collision detected with: {collision.gameObject.name}, Tag: {collision.gameObject.tag}");
+        sm.ChangeState(newState);
+    }
 
+    private void OnCollisionEnter(Collision collision)
+    {
         if (collision.gameObject.CompareTag("FOOD"))
         {
-            sm.ChangeState(new EatState(this));
+            ChangeState(new EatState(this));
         }
 
-    }
-
-    void OnCollisionExit(Collision collision)
-    {
-        Debug.Log($"Collision ended with: {collision.gameObject.name}, Tag: {collision.gameObject.tag}");
-        if (collision.gameObject.CompareTag("FOOD"))
+        if (collision.gameObject.CompareTag("Wall") && sm.CurrentState is not HomeState)
         {
-            sm.ChangeState(new WalkState(this));
+            ChangeState(new WalkState(this));
         }
     }
 }

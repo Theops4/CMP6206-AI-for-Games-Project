@@ -21,17 +21,11 @@ public class EatState : State
     }
     public override void Execute()
     {
-        
-        count ++;
-        if (count > 2100)
+        count++;
+
+        if (count >= 2100)
         {
-            Debug.Log(count);
-            Debug.Log("Restarting Eat Animation");
-            animationComponent.Stop("Take 001");
-            count = 0;
-            animationComponent.Play("Take 001");
-            AnimationState state = animationComponent["Take 001"];
-            state.time = 120f / 60f; // Set the time to start from frame 120
+            owner.ChangeState(new HomeState(owner));
         }
     }
     public override void Exit()
